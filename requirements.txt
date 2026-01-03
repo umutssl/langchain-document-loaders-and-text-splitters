@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langchain-openai
+langchain-community
+langchain-experimental
+streamlit
+python-dotenv
+unstructured
+pypdf
+openpyxl
